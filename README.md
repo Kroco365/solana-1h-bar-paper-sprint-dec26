@@ -14,7 +14,9 @@ Selective cross-sectional momentum with a cash default:
 
 - Every 3 bars, score each symbol by its trailing 18-hour return.
 - Enter the top 4 symbols whose 18-hour return exceeds +2.5%, at 25% of
-  equity each. A position is kept while its 18-hour return stays above 0%
+  equity each, but only when at least 4 of the 7 symbols have a positive
+  18-hour return (breadth gate: a lone riser in a falling tape is usually
+  a trap). A position is kept while its 18-hour return stays above 0%
   (hysteresis, so a holding is not churned on small score changes).
 - A position down more than 4% from its cost is sold at the next open,
   checked every bar.
